@@ -1,0 +1,19 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+psycopg2-binary
+pymongo
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+opencv-python
+scipy
+tensorflow   # or tensorflow-cpu if on CPU
+freecad-python  # optional; see note below
+pythonocc-core # optional alternative to FreeCAD
+meshio
+svgpathtools
+reportlab      # for PDF process sheet export

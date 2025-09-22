@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Compiled libraries / binaries
+*.dll
+*.pyd
+*.so
+*.exe
+
+# Large external software folders
+FreeCAD*/
+cad/Lib/site-packages/
